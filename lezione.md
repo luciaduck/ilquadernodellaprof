@@ -16,13 +16,12 @@ Da questi bottoni potete accedere ai contenuti didattici che ho preparato per la
 
 ### Fase 2: laboratorio di lettura
 <div class="btn-grid">
-  <a href="/pag/meta/uni/es/trama" class="h-btn btn-lin">Quiz sulla trama</a>
-  <a href="/pag/meta/uni/cap2" class="h-btn btn-his">Il latinorum</a>
-  <a href="/pag/meta/uni/cap3" class="h-btn btn-his">L'Azzeccagarbugli</a>
+  <a href="/pag/meta/uni/trama" class="h-btn btn-lin">Quiz sulla trama</a>
+  <a href="/pag/meta/uni/cap2" class="h-btn btn-his">Il latinorum di don Abbondio</a>
+  <a href="/pag/meta/uni/cap3" class="h-btn btn-his">L'Azzecca-garbugli</a>
 </div>
 
 ### Fase 3: esercitazione
 <div class="btn-grid">
-  <a href="/pag/meta/uni/es/renzo" class="h-btn btn-his">Renzo in osteria</a>
-  <a href="/pag/meta/uni/valutazione" class="h-btn btn-o">Valutazione</a>
+  <a href="/pag/meta/uni/renzo" class="h-btn btn-his">Renzo in osteria</a>
 </div>
