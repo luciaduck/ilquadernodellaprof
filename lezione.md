@@ -6,7 +6,7 @@ extra_css: [buttons.css]
 
 ## I Promessi Sposi di Alessandro Manzoni
 
-Da questi bottoni potete accedere ai contenuti didattici che ho preparato per la mia lezione simulata.
+Da questi bottoni potete accedere ai contenuti didattici che ho preparato per la mia [lezione simulata](/pag/meta/img/presentazione-definitiva.pdf).
 
 ## Fase 1: classe capovolta
 <div class="btn-grid">
