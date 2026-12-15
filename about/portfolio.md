@@ -29,6 +29,7 @@ classe: lampone
 ## Italiano
 
 - [Come preparare un attivatore "tutto in una pagina"](/pag/lettura/tuttoinunapagina) (Reading Workshop)
+- [La mia lezione simulata sui Promessi Sposi per l'abilitazione](/lezione) (Reading Workshop)
 - [La prova della staccabilità](/pag/lingua/staccabile): come riconoscere un'espansione ai margini
 - [Bignami valenziale-generativo](/pag/lingua/bignami): per fare il punto sull'educazione linguistica
 - [Il pacco crudele](/pag/lingua/ruolosemantico): a Giada non piace il vetro e non è lei il soggetto! Una lezione sui ruoli semantici
